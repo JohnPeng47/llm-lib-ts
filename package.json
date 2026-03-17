@@ -1,0 +1,39 @@
+{
+  "name": "llm-lib",
+  "version": "0.1.0",
+  "description": "Unified LLM provider library - TypeScript port",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:phase1": "vitest run tests/phase1",
+    "test:phase2": "vitest run tests/phase2",
+    "test:phase3": "vitest run tests/phase3",
+    "test:phase4": "vitest run tests/phase4",
+    "test:phase5": "vitest run tests/phase5",
+    "test:phase6": "vitest run tests/phase6",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "tsup": "^8.0.0",
+    "@types/node": "^22.0.0",
+    "@types/better-sqlite3": "^7.6.0"
+  },
+  "dependencies": {
+    "zod": "^3.24.0",
+    "better-sqlite3": "^11.0.0"
+  }
+}
